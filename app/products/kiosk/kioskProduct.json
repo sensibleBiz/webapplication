@@ -1,0 +1,49 @@
+{
+  "details": [
+    {
+      "id": 1,
+      "model": "Model A",
+      "specs": [
+        {
+          "image": "/image/products/receipt.png",
+          "name": "Plug & Play Functionality"
+        },
+        {
+          "image": "/image/products/wifi.png",
+          "name": "15%-16% Increase In Order Value"
+        },
+        {
+          "image": "/image/products/computer-network.png",
+          "name": "10% Reducation In Operational Cost"
+        },
+        {
+          "image": "/image/products/full-battery.png",
+          "name": "Perfect Order Execution"
+        }
+      ],
+      "design": {
+        "Screen Size": "18.5 Inch / 22 Inch / 27 Inch",
+        "Display":"Touchscreen",
+        "RAM & ROM":"4 GB RAM ,32 GB ROM ",
+        "Connectivity": "Bluetooth, Wi-Fi,Ethernet",
+        "OS":"Android",
+        "Printer":"3 Inch Thermal Printer With Auto Cutter"
+      },
+      "optional": {
+        "Payment Mode":"Cash & UPI",
+        "Branding":"Personalised Advertisement On KIOSK",
+        "Menu":"Product Name & Image, Regional Language Name",
+        "Filters":"Category Filters & Search Bar",
+        "Reports":"UPI Transaction History,Item wise, Tax wise, Stock wise",
+        "Platform Supports":"Web & Mobile Application",
+        "Summary":"Daily Summary on Email",
+        "Authentication":"One Time Password Authentication",
+        "Data":"Import/Export to Excel"
+      }
+    }
+  ]
+}
+
+
+
+

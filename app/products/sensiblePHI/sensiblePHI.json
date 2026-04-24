@@ -1,0 +1,54 @@
+{
+    "details": [
+      {
+        "id": 1,
+        "model": "Model Elite",
+        "specs": [
+          {
+            "image": "/image/products/receipt.png",
+         
+            "name": "3 Inches External Thermal Printer"
+          },
+          {
+            "image": "/image/products/wifi.png",  
+          
+            "name": "Wi-Fi Connectivity"
+          },
+          {
+            "image": "/image/products/computer-network.png",
+          
+            "name": "Online & Offline"
+          },
+          {
+            "image": "/image/products/full-battery.png",
+      
+            "name": "15.6 Inch Large Screen"
+          }
+        ],
+        "design": {
+          "Screen Size": "16.5 Inch",
+          "Operating System":"Windows & Android",
+          "Windows Processor":"i5 Processor",
+          "Resolution": "1366 X 768 PX",
+          "Windows RAM & ROM":"8 GB RAM ,256 GB ROM ",
+          "Android RAM & ROM":"4 GB RAM ,32 GB ROM ",
+          "Supports External Attachments":"RFID (optional), Multiple USB Ports,Barcode Scanner,Weighing Scale,Barcode Printer",
+          "Connectivity": "Bluetooth, Wi-Fi, Ethernet (Windows Only)"
+        },
+        "optional": {
+          "Add Ons":"Support Captain App & Swiggy,Zomato Integration",
+          "Filters":"Category Filters & Search Bar",
+          "Reports":"Item wise, Tax wise, Stock wise, Cashier wise Report",
+          "Platform Supports":"Web & Mobile Application",
+          "Summary":"Daily Summary on Email",
+          "Authentication":"One Time Password Authentication",
+          "Data":"Import/Export to Excel"
+        }
+      }
+    ]
+  }
+  
+  
+  
+  
+  

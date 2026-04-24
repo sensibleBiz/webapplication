@@ -1,0 +1,50 @@
+{
+    "details": [
+      {
+        "id": 1,
+        "model": "Model A",
+        "specs": [
+          {
+            "image": "/image/products/receipt.png",
+            "item": "Item 3",
+            "name": "2 Inches Inbuilt Thermal Printer"
+          },
+          {
+            "image": "/image/products/wifi.png",
+            "item": "Wi-Fi Connectivity",
+            "name": "Wi-Fi Connectivity"
+          },
+          {
+            "image": "/image/products/computer-network.png",
+            "item": "Item 5",
+            "name": "Online & Offline"
+          },
+          {
+            "image": "/image/products/full-battery.png",
+            "item": "Item 8",
+            "name": "Battery (Add On)"
+          }
+        ],
+        "design": {
+          "Screen Size": "10 Inch",
+          "Resolution": "1024 X 600 px",
+          "RAM & ROM":"2 GB RAM ,32 GB ROM ",
+          "Supports External Attachments":"RFID (optional), Multiple USB Ports,Barcode Scanner,Weighing Scale,Barcode Printer",
+          "Connectivity": "Bluetooth, Wi-Fi"
+        },
+        "optional": {
+          "Filters":"Category Filters & Search Bar",
+          "Reports":"Item wise, Tax wise, Stock wise, Cashier wise Report",
+          "Platform Supports":"Web & Mobile Application",
+          "Summary":"Daily Summary on Email",
+          "Authentication":"One Time Password Authentication",
+          "Data":"Import/Export to Excel",
+          "Add Ons":"Support Captain App & Swiggy,Zomato Integration"
+        }
+      }
+    ]
+}
+  
+
+
+
